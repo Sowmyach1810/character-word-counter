@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character and Word Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Character and Word Counter</h1>
+        <p>Type your text below to see the live count.</p>
+
+        <textarea id="textInput" placeholder="Start typing here..."></textarea>
+
+        <div class="counts">
+            <div class="count-box">
+                <h3 id="characterCount">0</h3>
+                <p>Characters</p>
+            </div>
+
+            <div class="count-box">
+                <h3 id="wordCount">0</h3>
+                <p>Words</p>
+            </div>
+
+            <div class="count-box">
+                <h3 id="sentenceCount">0</h3>
+                <p>Sentences</p>
+            </div>
+        </div>
+
+        <button id="clearBtn">Clear Text</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
